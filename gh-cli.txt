@@ -1,3 +1,10 @@
 sudo dnf install gh
 gh auth login
 gh repo create my-repo-name --public --source=. --push
+
+#branch delete	
+git push origin --delete feature-branch
+git branch -D feature-branch
+git fetch -p
+---
+gh repo delete feature-branch --local --remote
