@@ -1,2 +1,0 @@
-this is file2.txt
-new line in file2.txt

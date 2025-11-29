@@ -1,0 +1,2 @@
+this is file.txt
+new line in file.txt
