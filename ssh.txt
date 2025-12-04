@@ -1,1 +1,5 @@
-ssh-keygen -t rsa -b 4096 -C "pepe@mail.com"
+ssh-keygen -t rsa -b 4096 -C "name@mail.com"
+
+#http->ssh
+git remote set-url origin <ssh-url>
+
